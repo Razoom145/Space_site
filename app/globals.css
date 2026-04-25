@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+#home-page {
+    min-height: 100vh;
+
+    background-image:
+    url("/image/home/background-home-desktop.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+}
+
+a{
+    text-decoration: none;
+    border-bottom: 2px solid transparent; /* Линия есть, но прозрачная */
+    transition: 0.3s;
+}
+a:hover{
+    border-bottom: 2px solid white;
+    opacity: revert-layer;
+}
+
+#planet {
+     min-height: 100vh;
+
+     background-image:
+             url("/image/destination/background-destination-desktop.jpg");
+     background-size: cover;
+     background-position: center;
+     background-repeat: no-repeat;
+     background-attachment: fixed;
+
+ }
+
+
+#people {
+    min-height: 100vh;
+
+    background-image:
+            url("/image/crew/background-crew-desktop.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+}
+#technology {
+    min-height: 100vh;
+
+    background-image:
+            url("/image/technology/background-technology-desktop.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+}
